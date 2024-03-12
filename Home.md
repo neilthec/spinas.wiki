@@ -1,0 +1,1 @@
+The SPINAS Wiki serves as a dynamic platform for the community to create and share supplementary documentation, including FAQs, tips, and other resources that extend beyond this article. Contributions from users of all experience levels are highly encouraged. Those interested in contributing can request editing access to enrich the Wiki with valuable information and insights.
